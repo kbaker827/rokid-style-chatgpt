@@ -1,5 +1,7 @@
 # Rokid Style ChatGPT
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Audio-first ChatGPT assistant for Rokid AI Glasses Style.
 
 This Android/Kotlin port removes the iOS helper and HUD output from the original Rokid ChatGPT app. It runs as a foreground microphone service, listens for speech, sends the prompt to OpenAI Chat Completions, and reads the response aloud with Android TextToSpeech.
